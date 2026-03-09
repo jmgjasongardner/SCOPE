@@ -1,0 +1,75 @@
+/* ── SCOPE – Custom Styles ─────────────────────────────────────────────── */
+
+/* App-level */
+body {
+    background-color: #f4f6f9;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* ── Filter panel ──────────────────────────────────────────────────────── */
+.filter-panel {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    overflow-y: auto;
+}
+
+.filter-section {
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 0.75rem;
+}
+
+.filter-section:last-child {
+    border-bottom: none;
+}
+
+/* ── Network container ─────────────────────────────────────────────────── */
+#network-container {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    padding: 8px;
+}
+
+#network-graph {
+    border-radius: 6px;
+}
+
+/* ── Detail / sidebar panel ────────────────────────────────────────────── */
+.detail-panel {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    padding: 1rem;
+    max-height: 660px;
+    overflow-y: auto;
+}
+
+/* ── Tab styling ───────────────────────────────────────────────────────── */
+.tab--selected {
+    font-weight: 600 !important;
+    border-top: 3px solid #4A90E2 !important;
+}
+
+/* ── Table view ────────────────────────────────────────────────────────── */
+.table-view-container {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+/* ── Skill badges ──────────────────────────────────────────────────────── */
+.badge {
+    white-space: normal;
+    text-align: left;
+}
+
+/* ── Responsive tweaks ─────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+    .detail-panel {
+        max-height: 400px;
+    }
+}

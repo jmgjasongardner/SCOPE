@@ -1,0 +1,15 @@
+[project]
+name = "tnom-SCOPE"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Jason Gardner", email = "jmgjasongardner@gmail.com"},
+]
+dependencies = ["dash>=4.0.0"]
+requires-python = "==3.11.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
